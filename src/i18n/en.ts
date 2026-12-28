@@ -20,12 +20,13 @@ export const en = {
     product: { title: 'Personal products', text: 'My own ideas, built from scratch.' },
   },
   services: {
-    title: 'What I can build',
+    title: 'Whatever you have in mind, I’d be glad to help build it.',
+    text: 'The projects above are only a few examples. Yours may be something I’ve never built before, and that’s the part I enjoy most: learning how your work is done, asking until I understand it, and looking for the simplest solution that does the job well.',
     items: [
-      { title: 'Websites you can edit yourself', text: 'Fast sites that look right on a phone, show up in Google and let you change texts and photos without a developer.' },
-      { title: 'Booking and sign-ups', text: 'Free slots, waiting lists, limited places and confirmation emails, so people can book without a phone call.' },
-      { title: 'Management apps', text: 'One place for clients, calendar, invoices, money and reports, in place of scattered spreadsheets.' },
-      { title: 'Connections between systems', text: 'Apps that pass data to each other on their own, so nobody has to type the same thing twice.' },
+      { title: 'An idea at the beginning', text: 'A sketch or a few sentences are enough to start. We shape the rest together, step by step.' },
+      { title: 'Something that already exists', text: 'I can improve, repair or continue an application, with respect for the work already put into it.' },
+      { title: 'Work that takes too much time', text: 'If a task repeats every day, there is often a way for software to take it over quietly.' },
+      { title: 'Something hard to put into words', text: 'Tell me what you’d like to be easier. If I’m not the right person for it, I’ll say so honestly.' },
     ],
   },
   about: {

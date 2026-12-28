@@ -21,12 +21,13 @@ export const ro: Texts = {
     product: { title: 'Produse personale', text: 'Ideile mele, construite de la zero.' },
   },
   services: {
-    title: 'Ce pot construi',
+    title: 'Orice ai avea în minte, m-aș bucura să te ajut să construiești.',
+    text: 'Proiectele de mai sus sunt doar câteva exemple. Al tău poate fi ceva ce nu am mai construit, iar asta îmi place cel mai mult: să învăț cum se lucrează în domeniul tău, să întreb până înțeleg și să caut cea mai simplă soluție care își face bine treaba.',
     items: [
-      { title: 'Site-uri pe care le editezi singur', text: 'Site-uri rapide, care arată bine pe telefon, apar în Google și în care schimbi texte și poze fără programator.' },
-      { title: 'Programări și înscrieri', text: 'Ore libere, liste de așteptare, locuri limitate și emailuri de confirmare, ca oamenii să se programeze fără telefon.' },
-      { title: 'Aplicații de administrare', text: 'Un singur loc pentru clienți, calendar, facturi, bani și rapoarte, în locul tabelelor împrăștiate.' },
-      { title: 'Legături între sisteme', text: 'Aplicații care își trimit singure datele, ca nimeni să nu scrie același lucru de două ori.' },
+      { title: 'O idee la început de drum', text: 'O schiță sau câteva fraze sunt de ajuns ca să pornim. Restul îl conturăm împreună, pas cu pas.' },
+      { title: 'Ceva ce există deja', text: 'Pot îmbunătăți, repara sau continua o aplicație, cu respect pentru munca depusă deja în ea.' },
+      { title: 'O muncă ce cere prea mult timp', text: 'Dacă ceva se repetă în fiecare zi, de multe ori un program poate prelua sarcina, fără bătaie de cap.' },
+      { title: 'Ceva greu de pus în cuvinte', text: 'Spune-mi ce ai vrea să fie mai ușor. Dacă nu sunt omul potrivit, îți spun cinstit.' },
     ],
   },
   about: {

@@ -83,6 +83,9 @@ section { scroll-margin-top: 5rem; }
 .project:hover .shot { border-color: light-dark(#c4c4ca, #45454b); box-shadow: 0 18px 40px -24px rgb(0 0 0 / .35); }
 
 .band { margin-top: var(--gap); padding-block: var(--gap); background: var(--band); }
+.statement { max-width: 17em; }
+.band .services { margin-top: 4rem; }
+.band .services > div { padding-top: 1.25rem; border-top: 1px solid var(--line); }
 .services { display: grid; gap: 2.75rem 4rem; margin-top: 3rem; }
 .services dt { font-size: 1.1875rem; font-weight: 600; letter-spacing: -.02em; }
 .services dd { margin-top: .5rem; color: var(--soft); max-width: 34em; }

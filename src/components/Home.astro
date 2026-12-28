@@ -59,7 +59,8 @@ const groups = CATEGORIES
 
   <section id="services" class="band">
     <div class="wrap">
-      <h2>{t.services.title}</h2>
+      <h2 class="statement">{t.services.title}</h2>
+      <p class="intro">{t.services.text}</p>
       <dl class="services">
         {t.services.items.map((s) => <div><dt>{s.title}</dt><dd>{s.text}</dd></div>)}
       </dl>
