@@ -6,6 +6,7 @@ order: 1
 summary: The app the organisers use for events, participants, money, stock and what each person is owed.
 stack: [Node.js, Express, SQLite, React, Vite, Recharts, Docker, Traefik, GitHub Actions]
 shots:
+  - { src: ../../../assets/shots/management-dashboard.png, alt: "Dashboard with the year’s income, expenses, profit and a chart by month", caption: "The dashboard, with the year at a glance (demo data)" }
   - { src: ../../../assets/shots/management-events.png, alt: "List of events with income, costs and profit", caption: "Events with their income, costs and profit (demo data)" }
   - { src: ../../../assets/shots/management-modules.png, alt: Page where parts of the app are turned on and off, caption: An admin turns on only the parts that are needed }
 ---

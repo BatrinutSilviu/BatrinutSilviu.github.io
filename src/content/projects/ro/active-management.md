@@ -6,6 +6,7 @@ order: 1
 summary: Aplicația prin care organizatorii țin evidența evenimentelor, participanților, banilor, stocului și a sumelor cuvenite fiecăruia.
 stack: [Node.js, Express, SQLite, React, Vite, Recharts, Docker, Traefik, GitHub Actions]
 shots:
+  - { src: ../../../assets/shots/management-dashboard.png, alt: "Panoul principal cu încasările, cheltuielile și profitul anului și un grafic pe luni", caption: "Panoul principal, cu anul dintr-o privire (date demonstrative)" }
   - { src: ../../../assets/shots/management-events.png, alt: "Lista evenimentelor cu încasări, costuri și profit", caption: "Evenimente cu încasările, costurile și profitul lor (date demonstrative)" }
   - { src: ../../../assets/shots/management-modules.png, alt: Pagina din care se pornesc și se opresc părți ale aplicației, caption: Un administrator pornește doar părțile de care este nevoie }
 ---
