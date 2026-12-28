@@ -1,0 +1,50 @@
+export const en = {
+  title: 'Silviu Batrinut, web apps for businesses and communities',
+  description: 'Software engineer in Timișoara, Romania. I build websites, booking and management apps that businesses and communities use every day.',
+  skip: 'Skip to content',
+  nav: { work: 'Work', services: 'What I build', about: 'Experience', contact: 'Contact' },
+  hero: {
+    title: 'I build web apps that businesses and communities use every day.',
+    text: 'I’m Silviu, a software engineer in Timișoara with more than 8 years of experience. I take a project from the first idea to a live site, and I keep it running afterwards.',
+    work: 'See my work',
+    write: 'Write to me',
+  },
+  work: { title: 'Selected work', open: 'Read about the project' },
+  services: {
+    title: 'What I can build',
+    items: [
+      { title: 'Websites you can edit yourself', text: 'Fast sites that look right on a phone, show up in Google and let you change texts and photos without a developer.' },
+      { title: 'Booking and sign-ups', text: 'Free slots, waiting lists, limited places and confirmation emails, so people can book without a phone call.' },
+      { title: 'Management apps', text: 'One place for clients, calendar, invoices, money and reports, in place of scattered spreadsheets.' },
+      { title: 'Connections between systems', text: 'Apps that pass data to each other on their own, so nobody has to type the same thing twice.' },
+    ],
+  },
+  about: {
+    title: 'Experience',
+    jobs: [
+      { when: '2021 – present', role: 'Software Engineer', where: 'Lynx Solutions', text: 'Backend for a high-volume food-ordering platform connected to more than 50 providers: APIs, integrations and database performance.' },
+      { when: '2024 – 2025', role: 'Software Engineer, part-time', where: 'ITailors', text: 'New features and code improvements for ERP modules.' },
+      { when: '2018 – 2020', role: 'Software Engineer', where: 'Gremini', text: 'E-commerce integrations with Google, Shopify and Zendesk; warehouse, finance and ordering modules.' },
+      { when: '2017', role: 'Junior Software Engineer', where: 'Continental', text: 'C# software that detects people in thermal-camera data.' },
+    ],
+    skillsTitle: 'Technologies',
+    skills: [
+      { name: 'Backend', list: 'PHP, Laravel, Node.js, Express, TypeScript, REST, tRPC' },
+      { name: 'Frontend', list: 'React, Next.js, Astro, Tailwind CSS' },
+      { name: 'Data', list: 'MySQL, PostgreSQL, SQLite, Redis, Elasticsearch, Prisma' },
+      { name: 'Running it', list: 'Docker, Linux, Traefik, Nginx, GitHub Actions, backups, monitoring' },
+    ],
+    educationTitle: 'Education',
+    education: [
+      { when: '2019 – 2021', what: 'MSc, Information Systems Applied in Production and Services' },
+      { when: '2015 – 2019', what: 'BSc, Automation and Computer Science' },
+    ],
+    school: 'Politehnica University of Timișoara',
+    languagesTitle: 'Languages',
+    languages: 'Romanian (native), English (C1), German (A1)',
+  },
+  contact: { title: 'Have a project in mind?', text: 'Tell me in a few lines what you need and who will use it.' },
+  project: { back: 'All work', stack: 'Built with', links: 'Links', next: 'Next project' },
+  notFound: { title: 'This page doesn’t exist', text: 'The link may be old or mistyped.', home: 'Go to the home page' },
+};
+export type Texts = typeof en;

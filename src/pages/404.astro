@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import { TEXTS, homePath, type Lang } from '../i18n';
+// GitHub Pages has one page for every wrong address, so it speaks both languages.
+const langs: Lang[] = ['en', 'ro'];
+---
+<Base lang="en" title={TEXTS.en.notFound.title} description={TEXTS.en.notFound.text}>
+  <div class="wrap lost">
+    {langs.map((lang, i) => {
+      const { title, text, home } = TEXTS[lang].notFound;
+      const Heading = i ? 'h2' : 'h1';
+      return <section lang={lang}><Heading>{title}</Heading><p>{text}</p><p><a href={homePath(lang)}>{home}</a></p></section>;
+    })}
+  </div>
+</Base>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+<defs><filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38"/></filter><clipPath id="c"><rect x="170" y="110" width="1100" height="680"/></clipPath></defs>
+<rect width="1440" height="900" fill="#123d2f"/>
+<g clip-path="url(#c)"><g filter="url(#b)"><ellipse cx="560" cy="430" rx="190" ry="130" fill="#e9c74b" opacity=".55"/><ellipse cx="640" cy="400" rx="90" ry="70" fill="#f0703c" opacity=".85"/><ellipse cx="930" cy="560" rx="130" ry="90" fill="#e9c74b" opacity=".5"/><ellipse cx="960" cy="570" rx="50" ry="40" fill="#f0703c" opacity=".7"/><ellipse cx="350" cy="620" rx="100" ry="70" fill="#8fce77" opacity=".5"/></g></g>
+<g fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="5"><rect x="170" y="110" width="1100" height="680"/><path d="M720 110v680"/><circle cx="720" cy="450" r="100"/><path d="M170 270h130a60 60 0 0 1 60 60v240a60 60 0 0 1-60 60H170M1270 270h-130a60 60 0 0 0-60 60v240a60 60 0 0 0 60 60h130"/></g>
+<g stroke="#fff" stroke-width="4" stroke-dasharray="14 12" fill="none"><path d="M430 580 620 390 860 300 1010 540 1235 440"/></g>
+<g stroke="#123d2f" stroke-width="5"><g fill="#fff"><circle cx="430" cy="580" r="20"/><circle cx="620" cy="390" r="20"/><circle cx="860" cy="300" r="20"/><circle cx="1010" cy="540" r="20"/><circle cx="235" cy="450" r="20"/></g><g fill="#7cc4ff"><circle cx="560" cy="620" r="20"/><circle cx="770" cy="520" r="20"/><circle cx="940" cy="400" r="20"/><circle cx="1090" cy="640" r="20"/><circle cx="1215" cy="490" r="20"/></g></g>
+</svg>

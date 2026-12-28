@@ -1,0 +1,51 @@
+import type { Texts } from './en';
+
+export const ro: Texts = {
+  title: 'Silviu Batrinut, aplicații web pentru afaceri și comunități',
+  description: 'Inginer software din Timișoara. Construiesc site-uri, aplicații de programări și de administrare pe care afacerile și comunitățile le folosesc zi de zi.',
+  skip: 'Sari la conținut',
+  nav: { work: 'Proiecte', services: 'Ce construiesc', about: 'Experiență', contact: 'Contact' },
+  hero: {
+    title: 'Construiesc aplicații web pe care afacerile și comunitățile le folosesc zi de zi.',
+    text: 'Sunt Silviu, inginer software din Timișoara, cu peste 8 ani de experiență. Duc un proiect de la prima idee până la site-ul publicat și am grijă de el și după aceea.',
+    work: 'Vezi proiectele',
+    write: 'Scrie-mi',
+  },
+  work: { title: 'Proiecte alese', open: 'Citește despre proiect' },
+  services: {
+    title: 'Ce pot construi',
+    items: [
+      { title: 'Site-uri pe care le editezi singur', text: 'Site-uri rapide, care arată bine pe telefon, apar în Google și în care schimbi texte și poze fără programator.' },
+      { title: 'Programări și înscrieri', text: 'Ore libere, liste de așteptare, locuri limitate și emailuri de confirmare, ca oamenii să se programeze fără telefon.' },
+      { title: 'Aplicații de administrare', text: 'Un singur loc pentru clienți, calendar, facturi, bani și rapoarte, în locul tabelelor împrăștiate.' },
+      { title: 'Legături între sisteme', text: 'Aplicații care își trimit singure datele, ca nimeni să nu scrie același lucru de două ori.' },
+    ],
+  },
+  about: {
+    title: 'Experiență',
+    jobs: [
+      { when: '2021 – prezent', role: 'Inginer software', where: 'Lynx Solutions', text: 'Backend pentru o platformă de comenzi de mâncare cu volum mare, conectată la peste 50 de furnizori: API-uri, integrări și performanța bazei de date.' },
+      { when: '2024 – 2025', role: 'Inginer software, part-time', where: 'ITailors', text: 'Funcții noi și îmbunătățiri de cod pentru module ERP.' },
+      { when: '2018 – 2020', role: 'Inginer software', where: 'Gremini', text: 'Integrări pentru magazine online cu Google, Shopify și Zendesk; module de depozit, financiar și comenzi.' },
+      { when: '2017', role: 'Inginer software junior', where: 'Continental', text: 'Software în C# care detectează oameni în datele unei camere termice.' },
+    ],
+    skillsTitle: 'Tehnologii',
+    skills: [
+      { name: 'Backend', list: 'PHP, Laravel, Node.js, Express, TypeScript, REST, tRPC' },
+      { name: 'Frontend', list: 'React, Next.js, Astro, Tailwind CSS' },
+      { name: 'Date', list: 'MySQL, PostgreSQL, SQLite, Redis, Elasticsearch, Prisma' },
+      { name: 'Operare', list: 'Docker, Linux, Traefik, Nginx, GitHub Actions, backup, monitorizare' },
+    ],
+    educationTitle: 'Studii',
+    education: [
+      { when: '2019 – 2021', what: 'Master, Sisteme informatice aplicate în producție și servicii' },
+      { when: '2015 – 2019', what: 'Licență, Automatică și Calculatoare' },
+    ],
+    school: 'Universitatea Politehnica Timișoara',
+    languagesTitle: 'Limbi',
+    languages: 'Română (maternă), engleză (C1), germană (A1)',
+  },
+  contact: { title: 'Ai un proiect în minte?', text: 'Spune-mi în câteva rânduri de ce ai nevoie și cine îl va folosi.' },
+  project: { back: 'Toate proiectele', stack: 'Construit cu', links: 'Linkuri', next: 'Următorul proiect' },
+  notFound: { title: 'Pagina nu există', text: 'Linkul poate fi vechi sau scris greșit.', home: 'Mergi la prima pagină' },
+};
