@@ -22,6 +22,14 @@ const { Content } = await render(project.entry);
       <Image src={cover.src} alt={cover.alt} widths={[480, 800, 1200, 1440]} sizes="(min-width: 74rem) 70rem, 100vw" loading="eager" />
       <figcaption>{cover.caption}</figcaption>
     </figure>
+    {data.highlights && (
+      <section class="highlights">
+        <h2>{data.highlights.title}</h2>
+        <dl class="services">
+          {data.highlights.items.map((h) => <div><dt>{h.title}</dt><dd>{h.text}</dd></div>)}
+        </dl>
+      </section>
+    )}
     <div class="body">
       <div class="prose"><Content /></div>
       <aside class="facts">
