@@ -1,7 +1,8 @@
 ---
 title: Matchcraft
-kind: Personal product
-order: 7
+kind: Tournaments for any sport
+category: product
+order: 1
 summary: Create a tournament for any sport, enter the scores and share a live page that everyone can follow.
 stack: [React, TypeScript, Node.js, Express, SQLite, Stripe]
 links:

@@ -1,7 +1,8 @@
 ---
 title: Active Timișoara
-kind: Community website
-order: 6
+kind: Sports community
+category: website
+order: 2
 summary: The public face of a sports community, with a calendar that gathers the events from all its apps.
 stack: [Astro, Sanity, Vercel]
 links:

@@ -1,7 +1,8 @@
 ---
 title: Active Padel
 kind: Tournaments and leagues
-order: 2
+category: platform
+order: 1
 summary: Players sign up for tournaments, follow results and climb the ranking; organisers run the whole evening from their phone.
 stack: [React, TypeScript, Vite, Tailwind CSS, tRPC, Node.js, PostgreSQL, Prisma, Supabase, Docker]
 links:

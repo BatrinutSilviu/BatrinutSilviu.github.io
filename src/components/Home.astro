@@ -3,7 +3,7 @@ import type { ImageMetadata } from 'astro';
 import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
 import Icon from './Icon.astro';
-import { ME } from '../config';
+import { CATEGORIES, ME } from '../config';
 import { TEXTS, projectPath, projectsIn, type Lang } from '../i18n';
 
 const { lang } = Astro.props as { lang: Lang };
@@ -11,6 +11,9 @@ const t = TEXTS[lang];
 // Your photo: src/assets/photo.jpg (or .jpeg, .png, .webp). Without one, the text stands alone.
 const photo = Object.values(import.meta.glob<ImageMetadata>('../assets/photo.{jpg,jpeg,png,webp}', { eager: true, import: 'default' }))[0];
 const projects = await projectsIn(lang);
+const groups = CATEGORIES
+  .map((category) => ({ category, list: projects.filter((p) => p.entry.data.category === category) }))
+  .filter((g) => g.list.length);
 ---
 <Base lang={lang} title={t.title} description={t.description} paths={{ en: '/', ro: '/ro/' }}>
   <section class:list={['hero wrap', { 'with-photo': photo }]}>
@@ -28,22 +31,30 @@ const projects = await projectsIn(lang);
 
   <section id="work" class="wrap">
     <h2>{t.work.title}</h2>
-    <ul class="projects">
-      {projects.map(({ entry: { data }, slug }, i) => (
-        <li class="project">
-          <div class="shot">
-            <Image src={data.shots[0].src} alt="" widths={[480, 800, 1200, 1440]} loading={i ? 'lazy' : 'eager'}
-              sizes={i ? '(min-width: 62rem) 34rem, 100vw' : '(min-width: 74rem) 70rem, 100vw'} />
-          </div>
-          <div class="text">
-            <p class="kind">{data.kind}</p>
-            <h3><a href={projectPath(lang, slug)}>{data.title}</a></h3>
-            <p>{data.summary}</p>
-            <p class="more" aria-hidden="true">{t.work.open}<Icon name="arrow" /></p>
-          </div>
-        </li>
-      ))}
-    </ul>
+    {groups.map(({ category, list }, g) => (
+      <section class="group" aria-labelledby={category}>
+        <div class="group-head">
+          <h3 id={category}>{t.categories[category].title}</h3>
+          <p>{t.categories[category].text}</p>
+        </div>
+        <ul class:list={['projects', { three: list.length > 2 }]}>
+          {list.map(({ entry: { data }, slug }) => (
+            <li class="project">
+              <div class="shot">
+                <Image src={data.shots[0].src} alt="" widths={[480, 800, 1200, 1440]} loading={g ? 'lazy' : 'eager'}
+                  sizes={`(min-width: 62rem) ${list.length > 2 ? 24 : 37}rem, (min-width: 48rem) 50vw, 100vw`} />
+              </div>
+              <div class="text">
+                <p class="kind">{data.kind}</p>
+                <h4><a href={projectPath(lang, slug)}>{data.title}</a></h4>
+                <p>{data.summary}</p>
+                <p class="more" aria-hidden="true">{t.work.open}<Icon name="arrow" /></p>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
   </section>
 
   <section id="services" class="band">

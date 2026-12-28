@@ -1,7 +1,8 @@
 ---
 title: Matchcraft
-kind: Produs personal
-order: 7
+kind: Turnee pentru orice sport
+category: product
+order: 1
 summary: Creezi un turneu pentru orice sport, introduci scorurile și trimiți o pagină live pe care o poate urmări oricine.
 stack: [React, TypeScript, Node.js, Express, SQLite, Stripe]
 links:

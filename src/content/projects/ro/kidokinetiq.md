@@ -1,26 +1,25 @@
 ---
 title: Kidokinetiq
 kind: Cabinet de kinetoterapie
-order: 4
-summary: Un site pentru un cabinet de kinetoterapie pentru copii și aplicația care ține în ordine ședințele, pacienții și facturile.
-stack: [Next.js, React, Tailwind CSS, Sanity, Node.js, Express, SQLite, Docker]
+category: website
+order: 1
+summary: Site-ul unui cabinet de kinetoterapie pentru copii, cu servicii, blog, testimoniale și cereri de programare.
+stack: [Next.js, React, Tailwind CSS, Sanity, Resend]
 links:
-  - { label: Site-ul cabinetului, url: https://kidokinetiq.ro }
+  - { label: Deschide site-ul, url: https://kidokinetiq.ro }
 shots:
-  - { src: ../../../assets/shots/kidokinetiq-site.png, alt: Prima pagină a site-ului Kidokinetiq, caption: Site-ul public }
-  - { src: ../../../assets/shots/practice-calendar.png, alt: Calendar săptămânal cu ședințele unor pacienți inventați, caption: "Aplicația cabinetului, cu pacienți inventați" }
+  - { src: ../../../assets/shots/kidokinetiq-site.png, alt: Prima pagină a site-ului Kidokinetiq, caption: Prima pagină }
 ---
 
 ## Nevoia
 
-Părinții vor să înțeleagă ce oferă cabinetul și cum obțin o programare. Cabinetul trebuie să planifice ședințele, să urmărească progresul fiecărui copil și să știe ce facturi sunt plătite.
+Părinții vor să înțeleagă repede ce oferă cabinetul, pentru cine este și cum obțin o programare.
 
 ## Ce am construit
 
-- **Un site** cu servicii, blog și testimoniale, pe care cabinetul îl actualizează fără programator.
-- **Un calendar** pentru ședințele de la cabinet și de acasă, pentru fiecare terapeut.
-- **Pagini de pacient** cu evaluări și progresul în timp.
-- **Facturi și pachete** de ședințe, cu PDF-uri și o imagine clară a sumelor rămase de plată.
-- **Acces privat pentru părinți**, protejat cu un PIN.
+- **Pagini de servicii** cu prețuri, durată și număr de ședințe.
+- **Un blog și testimoniale** care dau încredere și aduc vizitatori din Google.
+- **Un formular de contact** pentru programări.
+- **Texte și poze** pe care cabinetul le schimbă singur, fără programator.
 
-Aplicația cabinetului este The Manager, adaptată muncii unui terapeut, cu propria copie și propria bază de date.
+Munca de zi cu zi a cabinetului se face într-o aplicație separată, Kidokinetiq Admin.

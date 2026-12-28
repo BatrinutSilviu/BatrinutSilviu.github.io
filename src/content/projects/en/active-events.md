@@ -1,7 +1,8 @@
 ---
 title: Active Events
 kind: Hikes and events
-order: 3
+category: platform
+order: 2
 summary: Members find a hike or a match, sign up, pay and sort out the cars, all in one place instead of in group chats.
 stack: [Next.js, React, TypeScript, Prisma, Auth.js, Leaflet, Resend, Docker]
 links:
@@ -24,4 +25,4 @@ A weekend hike needs a list of who’s coming, who has paid, who drives and who 
 - **Events created by members**, not only by the organisers.
 - **Romanian and English**, with every event easy to find on Google.
 
-Padel tournaments appear here too, and every event reaches The Manager on its own.
+Padel tournaments appear here too, and every event reaches Active Management on its own.

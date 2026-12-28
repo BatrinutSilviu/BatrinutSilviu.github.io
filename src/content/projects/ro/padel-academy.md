@@ -1,7 +1,8 @@
 ---
 title: Active Padel Academy
 kind: Antrenor de padel
-order: 5
+category: website
+order: 3
 summary: Site-ul unui antrenor, unde jucătorii aleg cursul, locația și o oră liberă, iar antrenorul confirmă programarea.
 stack: [Next.js, React, TypeScript, Tailwind CSS, Prisma, SQLite]
 links:

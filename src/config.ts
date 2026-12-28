@@ -8,5 +8,8 @@ export const ME = {
   linkedin: 'https://www.linkedin.com/in/silviu-b%C4%83tr%C3%AEnu%C5%A3-875aa717b/',
 };
 
-/** Projects that are not published. Use the file name, e.g. ['kidokinetiq', 'padel-academy']. */
+/** The sections of the work list, in the order the home page shows them. Their names are in src/i18n. */
+export const CATEGORIES = ['management', 'platform', 'website', 'product'] as const;
+
+/** Projects that are not published. Use the file name, e.g. ['kidokinetiq', 'kidokinetiq-admin', 'padel-academy']. */
 export const HIDDEN_PROJECTS: string[] = [];

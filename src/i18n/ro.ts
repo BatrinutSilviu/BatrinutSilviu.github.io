@@ -14,6 +14,12 @@ export const ro: Texts = {
     write: 'Scrie-mi',
   },
   work: { title: 'Proiecte alese', open: 'Citește despre proiect' },
+  categories: {
+    management: { title: 'Aplicații de management', text: 'Aplicații private în care o echipă lucrează zi de zi: calendar, clienți, bani, facturi.' },
+    platform: { title: 'Platforme de înscrieri', text: 'Aplicații publice în care oamenii își fac cont, se înscriu la evenimente și urmăresc rezultatele.' },
+    website: { title: 'Site-uri de prezentare', text: 'Site-uri publice care explică ce face o afacere și transformă vizitatorii în clienți.' },
+    product: { title: 'Produse personale', text: 'Ideile mele, construite de la zero.' },
+  },
   services: {
     title: 'Ce pot construi',
     items: [

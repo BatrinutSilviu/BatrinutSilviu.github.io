@@ -1,7 +1,8 @@
 ---
 title: Active Padel Academy
 kind: Padel coach
-order: 5
+category: website
+order: 3
 summary: A coach’s website where players pick a course, a place and a free time, and the coach confirms the booking.
 stack: [Next.js, React, TypeScript, Tailwind CSS, Prisma, SQLite]
 links:

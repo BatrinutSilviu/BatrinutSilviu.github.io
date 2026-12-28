@@ -1,26 +1,25 @@
 ---
 title: Kidokinetiq
 kind: Physical therapy practice
-order: 4
-summary: A website for a children’s physical therapy practice, and the app that keeps its sessions, patients and invoices in order.
-stack: [Next.js, React, Tailwind CSS, Sanity, Node.js, Express, SQLite, Docker]
+category: website
+order: 1
+summary: The website of a children’s physical therapy practice, with services, blog, testimonials and appointment requests.
+stack: [Next.js, React, Tailwind CSS, Sanity, Resend]
 links:
-  - { label: Practice website, url: https://kidokinetiq.ro }
+  - { label: Open the site, url: https://kidokinetiq.ro }
 shots:
-  - { src: ../../../assets/shots/kidokinetiq-site.png, alt: Home page of the Kidokinetiq website, caption: The public website }
-  - { src: ../../../assets/shots/practice-calendar.png, alt: Week calendar with therapy sessions of invented patients, caption: "The practice app, with invented patients" }
+  - { src: ../../../assets/shots/kidokinetiq-site.png, alt: Home page of the Kidokinetiq website, caption: The home page }
 ---
 
 ## The need
 
-Parents need to understand what the practice offers and how to get an appointment. The practice needs to plan sessions, follow each child’s progress and know which invoices are paid.
+Parents want to understand quickly what the practice offers, who it’s for and how to get an appointment.
 
 ## What I built
 
-- **A website** with services, blog and testimonials, which the practice updates without a developer.
-- **A calendar** for sessions at the practice and at home, for each therapist.
-- **Patient pages** with evaluations and progress over time.
-- **Invoices and packages** of sessions, with PDFs and a clear view of what is still owed.
-- **Private access for parents**, protected by a PIN.
+- **Service pages** with prices, length and number of sessions.
+- **A blog and testimonials** that build trust and bring visitors from Google.
+- **A contact form** for appointments.
+- **Texts and photos** the practice changes itself, without a developer.
 
-The practice app is The Manager, set up for a therapist’s work, with the practice’s own copy and database.
+The practice’s daily work happens in a separate app, Kidokinetiq Admin.

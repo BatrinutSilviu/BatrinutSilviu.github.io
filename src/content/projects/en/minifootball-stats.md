@@ -1,7 +1,8 @@
 ---
 title: Minifootball Stats
-kind: Personal product
-order: 8
+kind: Match video analysis
+category: product
+order: 2
 summary: Upload a video of a mini-football match and get possession, passes, shots, distance and advice for the next game.
 stack: [Python, FastAPI, YOLOv8, OpenCV, scikit-learn, React, TypeScript]
 links:

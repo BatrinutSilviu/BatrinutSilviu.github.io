@@ -13,6 +13,12 @@ export const en = {
     write: 'Write to me',
   },
   work: { title: 'Selected work', open: 'Read about the project' },
+  categories: {
+    management: { title: 'Management apps', text: 'Private apps a team works in every day: calendar, clients, money, invoices.' },
+    platform: { title: 'Sign-up platforms', text: 'Public apps where people make an account, sign up for events and follow results.' },
+    website: { title: 'Presentation websites', text: 'Public sites that explain what a business does and turn visitors into clients.' },
+    product: { title: 'Personal products', text: 'My own ideas, built from scratch.' },
+  },
   services: {
     title: 'What I can build',
     items: [

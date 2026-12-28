@@ -1,7 +1,8 @@
 ---
 title: Active Timișoara
-kind: Site de comunitate
-order: 6
+kind: Comunitate sportivă
+category: website
+order: 2
 summary: Imaginea publică a unei comunități sportive, cu un calendar care adună evenimentele din toate aplicațiile ei.
 stack: [Astro, Sanity, Vercel]
 links:

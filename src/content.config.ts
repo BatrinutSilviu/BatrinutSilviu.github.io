@@ -1,6 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { CATEGORIES } from './config';
 
 /** One file per project and language: projects/en/<project>.md and projects/ro/<project>.md. */
 const projects = defineCollection({
@@ -10,6 +11,8 @@ const projects = defineCollection({
       title: z.string(),
       summary: z.string(),
       kind: z.string(),
+      category: z.enum(CATEGORIES),
+      /** Its place inside the category. */
       order: z.number(),
       stack: z.array(z.string()),
       links: z.array(z.object({ label: z.string(), url: z.url() })).default([]),

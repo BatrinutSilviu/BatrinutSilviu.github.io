@@ -1,7 +1,8 @@
 ---
 title: Active Padel
 kind: Turnee și ligi
-order: 2
+category: platform
+order: 1
 summary: Jucătorii se înscriu la turnee, urmăresc rezultatele și urcă în clasament, iar organizatorii conduc toată seara de pe telefon.
 stack: [React, TypeScript, Vite, Tailwind CSS, tRPC, Node.js, PostgreSQL, Prisma, Supabase, Docker]
 links:

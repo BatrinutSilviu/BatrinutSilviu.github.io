@@ -1,7 +1,8 @@
 ---
 title: Active Events
 kind: Drumeții și evenimente
-order: 3
+category: platform
+order: 2
 summary: Membrii găsesc o drumeție sau un meci, se înscriu, plătesc și se împart pe mașini într-un singur loc, nu în grupuri de chat.
 stack: [Next.js, React, TypeScript, Prisma, Auth.js, Leaflet, Resend, Docker]
 links:
@@ -24,4 +25,4 @@ Pentru o drumeție de weekend trebuie să știi cine vine, cine a plătit, cine 
 - **Evenimente create de membri**, nu doar de organizatori.
 - **Română și engleză**, cu fiecare eveniment ușor de găsit pe Google.
 
-Turneele de padel apar și ele aici, iar fiecare eveniment ajunge singur în The Manager.
+Turneele de padel apar și ele aici, iar fiecare eveniment ajunge singur în Active Management.

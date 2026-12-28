@@ -1,7 +1,8 @@
 ---
 title: Minifootball Stats
-kind: Produs personal
-order: 8
+kind: Analiza filmărilor de meci
+category: product
+order: 2
 summary: Încarci filmarea unui meci de minifotbal și afli posesia, pasele, șuturile, distanța și sfaturi pentru meciul următor.
 stack: [Python, FastAPI, YOLOv8, OpenCV, scikit-learn, React, TypeScript]
 links:
