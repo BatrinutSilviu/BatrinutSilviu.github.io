@@ -52,7 +52,7 @@ section { scroll-margin-top: 5rem; }
 .hero h1 { margin-top: 1.75rem; font-size: clamp(2.625rem, 7.4vw, 6rem); font-weight: 700; line-height: 1; letter-spacing: -.055em; }
 .hero h1 span { display: block; color: light-dark(#71717a, #8f8f99); }
 .intro { margin-top: 2rem; max-width: 33em; font-size: clamp(1.0625rem, 1.6vw, 1.25rem); color: var(--soft); }
-.actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2.5rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .875rem; margin-top: 2.5rem; }
 .button { display: inline-flex; align-items: center; gap: .75rem; min-height: 2.875rem; padding: 0 1.75rem; border: 1px solid var(--button); border-radius: 99px; background: var(--button); color: var(--on-button); font-size: .9375rem; font-weight: 500; text-decoration: none; transition: opacity .15s, border-color .15s; }
 .button:hover { opacity: .86; }
 .button:focus-visible { border-radius: 99px; }
@@ -93,7 +93,6 @@ section { scroll-margin-top: 5rem; }
 .about { padding-block: var(--gap); display: grid; gap: 4rem; }
 .jobs { margin-top: 3rem; }
 .jobs li { padding-block: 1.75rem; border-top: 1px solid var(--line); }
-.cv { margin-top: 1rem; }
 .jobs h3 { font-size: 1.1875rem; }
 .jobs p, .facts p, .facts dd { color: var(--soft); }
 .jobs .role { color: var(--ink); margin-block: .3rem .4rem; }
@@ -141,6 +140,7 @@ figcaption { margin-top: .9rem; font-size: .9rem; color: var(--soft); }
 .lost a { display: inline-block; padding-block: .3rem; }
 
 @media (max-width: 47.99rem) { .top nav { display: none; } }
+@media (max-width: 29.99rem) { .button { padding-inline: 1.3rem; } }
 @media (min-width: 48rem) {
   .projects, .services { grid-template-columns: 1fr 1fr; }
   .with-photo { grid-template-columns: 1fr minmax(13rem, 21rem); gap: 3rem; align-items: center; }

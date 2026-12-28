@@ -24,6 +24,7 @@ const groups = CATEGORIES
       <div class="actions">
         <a class="button" href="#work">{t.hero.work}<Icon name="arrow" /></a>
         <a class="button quiet" href={`mailto:${ME.email}`}>{t.hero.write}</a>
+        <a class="button quiet" href={ME.cv} download>{t.hero.cv}<Icon name="download" /></a>
       </div>
     </div>
     {photo && <Image class="photo" src={photo} alt={ME.name} width={640} height={800} fit="cover" loading="eager" />}
@@ -78,7 +79,6 @@ const groups = CATEGORIES
           </li>
         ))}
       </ol>
-      <a class="button quiet cv" href={ME.cv} download>{t.about.cv}<Icon name="download" /></a>
     </div>
     <div class="facts">
       <h3>{t.about.skillsTitle}</h3>

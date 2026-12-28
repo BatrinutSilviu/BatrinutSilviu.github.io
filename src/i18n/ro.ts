@@ -12,13 +12,14 @@ export const ro: Texts = {
     text: 'Construiesc site-uri, aplicații de programări și de administrare pentru afaceri și comunități. Duc un proiect de la prima idee până la site-ul publicat și am grijă de el și după aceea.',
     work: 'Vezi proiectele',
     write: 'Scrie-mi',
+    cv: 'Descarcă CV-ul',
   },
   work: { title: 'Proiecte alese', open: 'Citește despre proiect' },
   categories: {
     management: { title: 'Aplicații de management', text: 'Aplicații private în care o echipă lucrează zi de zi: calendar, clienți, bani, facturi.' },
     platform: { title: 'Platforme de înscrieri', text: 'Aplicații publice în care oamenii își fac cont, se înscriu la evenimente și urmăresc rezultatele.' },
     website: { title: 'Site-uri de prezentare', text: 'Site-uri publice care explică ce face o afacere și transformă vizitatorii în clienți.' },
-    product: { title: 'Produse personale', text: 'Ideile mele, construite de la zero.' },
+    product: { title: 'Produse personale', text: 'Aici încerc idei noi, de la turnee pentru orice sport la analiza filmărilor de meci.' },
   },
   services: {
     title: 'Orice ai avea în minte, m-aș bucura să te ajut să construiești.',
@@ -32,7 +33,6 @@ export const ro: Texts = {
   },
   about: {
     title: 'Experiență',
-    cv: 'Descarcă CV-ul (în engleză)',
     jobs: [
       { when: '2021 – prezent', role: 'Inginer software', where: 'Lynx Solutions', text: 'Backend pentru o platformă de comenzi de mâncare cu volum mare, conectată la peste 50 de furnizori: API-uri, integrări și performanța bazei de date.' },
       { when: '2024 – 2025', role: 'Inginer software, part-time', where: 'ITailors', text: 'Funcții noi și îmbunătățiri de cod pentru module ERP.' },

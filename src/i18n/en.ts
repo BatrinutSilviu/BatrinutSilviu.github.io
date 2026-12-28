@@ -11,13 +11,14 @@ export const en = {
     text: 'I build websites, booking and management apps for businesses and communities. I take a project from the first idea to a live site, and I keep it running afterwards.',
     work: 'See my work',
     write: 'Write to me',
+    cv: 'Download CV',
   },
   work: { title: 'Selected work', open: 'Read about the project' },
   categories: {
     management: { title: 'Management apps', text: 'Private apps a team works in every day: calendar, clients, money, invoices.' },
     platform: { title: 'Sign-up platforms', text: 'Public apps where people make an account, sign up for events and follow results.' },
     website: { title: 'Presentation websites', text: 'Public sites that explain what a business does and turn visitors into clients.' },
-    product: { title: 'Personal products', text: 'My own ideas, built from scratch.' },
+    product: { title: 'Personal products', text: 'Where I try out new ideas, from tournaments for any sport to match video analysis.' },
   },
   services: {
     title: 'Whatever you have in mind, I’d be glad to help build it.',
@@ -31,7 +32,6 @@ export const en = {
   },
   about: {
     title: 'Experience',
-    cv: 'Download CV',
     jobs: [
       { when: '2021 – present', role: 'Software Engineer', where: 'Lynx Solutions', text: 'Backend for a high-volume food-ordering platform connected to more than 50 providers: APIs, integrations and database performance.' },
       { when: '2024 – 2025', role: 'Software Engineer, part-time', where: 'ITailors', text: 'New features and code improvements for ERP modules.' },
