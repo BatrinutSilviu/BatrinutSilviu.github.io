@@ -4,8 +4,11 @@ export const en = {
   skip: 'Skip to content',
   nav: { work: 'Work', services: 'What I build', about: 'Experience', contact: 'Contact' },
   hero: {
-    title: 'I build web apps that businesses and communities use every day.',
-    text: 'I’m Silviu, a software engineer in Timișoara with more than 8 years of experience. I take a project from the first idea to a live site, and I keep it running afterwards.',
+    badge: 'Software engineer, 8+ years',
+    /** The headline's two lines: the first in black, the second in grey. */
+    title: ['Web apps that people', 'use every day.'],
+    hi: 'Hi, I’m',
+    text: 'I build websites, booking and management apps for businesses and communities. I take a project from the first idea to a live site, and I keep it running afterwards.',
     work: 'See my work',
     write: 'Write to me',
   },

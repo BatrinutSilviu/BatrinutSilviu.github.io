@@ -6,8 +6,10 @@ export const ro: Texts = {
   skip: 'Sari la conținut',
   nav: { work: 'Proiecte', services: 'Ce construiesc', about: 'Experiență', contact: 'Contact' },
   hero: {
-    title: 'Construiesc aplicații web pe care afacerile și comunitățile le folosesc zi de zi.',
-    text: 'Sunt Silviu, inginer software din Timișoara, cu peste 8 ani de experiență. Duc un proiect de la prima idee până la site-ul publicat și am grijă de el și după aceea.',
+    badge: 'Inginer software, peste 8 ani',
+    title: ['Aplicații web pe care', 'le folosești zi de zi.'],
+    hi: 'Salut, sunt',
+    text: 'Construiesc site-uri, aplicații de programări și de administrare pentru afaceri și comunități. Duc un proiect de la prima idee până la site-ul publicat și am grijă de el și după aceea.',
     work: 'Vezi proiectele',
     write: 'Scrie-mi',
   },
