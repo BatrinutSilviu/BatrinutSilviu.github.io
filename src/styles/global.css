@@ -90,6 +90,7 @@ section { scroll-margin-top: 5rem; }
 .about { padding-block: var(--gap); display: grid; gap: 4rem; }
 .jobs { margin-top: 3rem; }
 .jobs li { padding-block: 1.75rem; border-top: 1px solid var(--line); }
+.cv { margin-top: 1rem; }
 .jobs h3 { font-size: 1.1875rem; }
 .jobs p, .facts p, .facts dd { color: var(--soft); }
 .jobs .role { color: var(--ink); margin-block: .3rem .4rem; }

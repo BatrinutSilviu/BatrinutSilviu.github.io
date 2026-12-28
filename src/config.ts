@@ -5,6 +5,8 @@ export const ME = {
   name: 'Silviu Batrinut',
   email: 'batrinutsilviu@gmail.com',
   github: 'https://github.com/BatrinutSilviu',
+  /** In public/: replace the file to publish a new CV. */
+  cv: '/Silviu_Batrinut_CV.pdf',
   linkedin: 'https://www.linkedin.com/in/silviu-b%C4%83tr%C3%AEnu%C5%A3-875aa717b/',
 };
 

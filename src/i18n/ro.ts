@@ -31,6 +31,7 @@ export const ro: Texts = {
   },
   about: {
     title: 'Experiență',
+    cv: 'Descarcă CV-ul (în engleză)',
     jobs: [
       { when: '2021 – prezent', role: 'Inginer software', where: 'Lynx Solutions', text: 'Backend pentru o platformă de comenzi de mâncare cu volum mare, conectată la peste 50 de furnizori: API-uri, integrări și performanța bazei de date.' },
       { when: '2024 – 2025', role: 'Inginer software, part-time', where: 'ITailors', text: 'Funcții noi și îmbunătățiri de cod pentru module ERP.' },

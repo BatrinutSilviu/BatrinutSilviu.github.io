@@ -30,6 +30,7 @@ export const en = {
   },
   about: {
     title: 'Experience',
+    cv: 'Download CV',
     jobs: [
       { when: '2021 – present', role: 'Software Engineer', where: 'Lynx Solutions', text: 'Backend for a high-volume food-ordering platform connected to more than 50 providers: APIs, integrations and database performance.' },
       { when: '2024 – 2025', role: 'Software Engineer, part-time', where: 'ITailors', text: 'New features and code improvements for ERP modules.' },
