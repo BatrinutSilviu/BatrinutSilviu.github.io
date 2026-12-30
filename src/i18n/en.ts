@@ -16,7 +16,7 @@ export const en = {
   work: { title: 'Selected work', open: 'Read about the project' },
   categories: {
     management: { title: 'Management apps', text: 'Private apps a team works in every day: calendar, clients, money, invoices.' },
-    platform: { title: 'Sign-up platforms', text: 'Public apps where people make an account, sign up for events and follow results.' },
+    platform: { title: 'Community platforms', text: 'Public apps that carry an event from start to finish: sign-ups, payments, matches, rankings and the chat between players.' },
     website: { title: 'Presentation websites', text: 'Public sites that explain what a business does and turn visitors into clients.' },
     product: { title: 'Personal products', text: 'Where I try out new ideas, from tournaments for any sport to match video analysis.' },
   },

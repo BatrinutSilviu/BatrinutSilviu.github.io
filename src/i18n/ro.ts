@@ -17,7 +17,7 @@ export const ro: Texts = {
   work: { title: 'Proiecte alese', open: 'Citește despre proiect' },
   categories: {
     management: { title: 'Aplicații de management', text: 'Aplicații private în care o echipă lucrează zi de zi: calendar, clienți, bani, facturi.' },
-    platform: { title: 'Platforme de înscrieri', text: 'Aplicații publice în care oamenii își fac cont, se înscriu la evenimente și urmăresc rezultatele.' },
+    platform: { title: 'Platforme pentru comunități', text: 'Aplicații publice care duc un eveniment de la început la sfârșit: înscrieri, plăți, meciuri, clasamente și discuțiile dintre participanți.' },
     website: { title: 'Site-uri de prezentare', text: 'Site-uri publice care explică ce face o afacere și transformă vizitatorii în clienți.' },
     product: { title: 'Produse personale', text: 'Aici încerc idei noi, de la turnee pentru orice sport la analiza filmărilor de meci.' },
   },
