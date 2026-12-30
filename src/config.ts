@@ -14,4 +14,4 @@ export const ME = {
 export const CATEGORIES = ['management', 'platform', 'website', 'product'] as const;
 
 /** Projects that are not published. Use the file name, e.g. ['kidokinetiq', 'kidokinetiq-admin', 'padel-academy']. */
-export const HIDDEN_PROJECTS: string[] = [];
+export const HIDDEN_PROJECTS: string[] = ['active-site', 'matchcraft', 'minifootball-stats'];
